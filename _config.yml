@@ -1,0 +1,15 @@
+# 站点配置
+title: "wwfAI 的个人主页"
+description: "从零开始学习 GitHub、AI 编程与免费上线的实践记录"
+lang: zh-CN
+baseurl: "/wwfai-homepage" # 仓库名对应的子路径
+timezone: Asia/Shanghai
+
+markdown: kramdown
+plugins: []
+
+collections:
+  - publications
+  - news
+  - showcase
+  - posts
