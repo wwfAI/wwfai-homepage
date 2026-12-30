@@ -1,0 +1,40 @@
+primary_name: "wwfAI"
+secondary_name: "AI 实践者"
+navbar_name: "wwfAI"
+
+positions:
+- name: AI 工具与自动化实践者
+- name: GitHub Pages 新手站长
+
+email: "wwfai@users.noreply.github.com"
+github: wwfAI
+
+short_bio_text_justify: true
+short_bio: >-
+  <p>你好，我是 <strong>wwfAI</strong>，正在从零开始系统学习 GitHub、AI 编程与网页自动化上线。</p>
+  <p>这个网站基于开源模板 <a href="https://github.com/luost26/academic-homepage" target="_blank">academic-homepage</a>，由 AI 辅助改造成全中文个人主页，并通过 <strong>GitHub Pages</strong> 免费发布。把「看不懂」一步步变成「做出来」，这里记录每一次动手实践。</p>
+
+portrait_url: /assets/images/photos/avatar.svg
+portrait_caption: "wwfAI 的 AI 风格头像"
+
+education:
+- name: GitHub 实战入门
+  position: 账号注册、网页汉化、仓库管理与 Pages 上线
+  date: 2026 年 12 月
+- name: AI 辅助开发
+  position: 用 AI 改造开源模板、自动编写与调试网页
+  date: 2026 年 12 月
+
+experience:
+- name: 个人主页项目
+  position: 下载开源模板 → AI 中文改造 → 免费部署上线
+  date: 2026 年 12 月
+- name: 浏览器汉化实践
+  position: 篡改猴 + GitHub 中文化脚本，实现全中文网页界面
+  date: 2026 年 12 月
+
+awards:
+- name: 完成第一个免费上线的个人网站
+  date: 2026
+- name: 打通 GitHub 从注册到发布的完整流程
+  date: 2026

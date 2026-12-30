@@ -1,0 +1,8 @@
+pages:
+# name 需与页面 front matter 中的 navbar_title 一致
+- name: 首页
+  url: /
+- name: 项目
+  url: /publications
+- name: 博客
+  url: /blog
