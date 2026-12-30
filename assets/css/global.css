@@ -150,3 +150,9 @@ div.lazy {
         transition: none;
     }
 }
+
+/* 保证中文长文本在经历卡片中正常换行，不被 flex 容器挤压 */
+.media-body {
+    flex: 1 1 0%;
+    min-width: 0;
+}
